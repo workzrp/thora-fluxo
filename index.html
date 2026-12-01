@@ -710,6 +710,11 @@ button{font:inherit;color:inherit}
   .dock-in > .dlab small,.dock-in > .cell small{font-size:8px;}
 }
 
+/* Mobile: remove only the progress timeline from the header */
+@media screen and (max-width: 860px) {
+  .hud .rail { display: none !important; }
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
