@@ -633,17 +633,20 @@ button{font:inherit;color:inherit}
   .btn.demo-cta,.cta a.btn.demo-cta::before{transition:none!important}
 }
 
-/* Rodapé: ocupar toda a largura útil e preservar os subtítulos em qualquer zoom */
+/* Rodapé: largura total e tipografia preservada */
 .dock{
-  padding-left:clamp(8px,1.25vw,24px);
-  padding-right:clamp(8px,1.25vw,24px);
+  left:0;
+  right:0;
+  width:100%;
+  padding-left:8px;
+  padding-right:8px;
 }
 .dock-in{
   width:100%;
   max-width:none;
   margin:0;
   grid-template-columns:repeat(5,minmax(0,1fr));
-  gap:6px;
+  gap:8px;
   align-items:stretch;
 }
 .dock-in > .dlab,
@@ -652,30 +655,22 @@ button{font:inherit;color:inherit}
   display:flex;
   flex-direction:row;
   align-items:center;
-  gap:8px;
-  padding:7px 8px;
+  gap:9px;
+  padding:7px 9px;
   text-align:left;
   overflow:hidden;
 }
 .dock-in > .dlab > div,
-.dock-in > .cell > div{
-  min-width:0;
-  flex:1 1 auto;
-}
+.dock-in > .cell > div{min-width:0;flex:1 1 auto;}
 .dock-in > .dlab .dock-icon,
 .dock-in > .cell .dock-symbol{
-  width:36px;
-  min-width:36px;
-  max-width:36px;
-  height:36px;
-  min-height:36px;
-  max-height:36px;
-  flex:0 0 36px;
+  width:36px;min-width:36px;max-width:36px;
+  height:36px;min-height:36px;max-height:36px;flex:0 0 36px;
 }
 .dock-in > .dlab b,
 .dock-in > .cell b{
   display:block;
-  font-size:clamp(10px,.72vw,12.5px);
+  font-size:13px;
   line-height:1.2;
   white-space:normal;
   overflow-wrap:normal;
@@ -684,20 +679,20 @@ button{font:inherit;color:inherit}
 .dock-in > .cell small{
   display:block !important;
   visibility:visible !important;
-  font-size:clamp(9px,.62vw,10.5px);
+  font-size:11px;
   line-height:1.25;
   margin-top:3px;
   white-space:normal;
-  overflow-wrap:anywhere;
+  overflow-wrap:break-word;
 }
 @media(max-width:1100px){
-  .dock-in{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:6px;}
+  .dock-in{gap:4px;padding:6px;}
   .dock-in > .dlab,.dock-in > .cell{gap:6px;padding:6px 5px;}
   .dock-in > .dlab .dock-icon,.dock-in > .cell .dock-symbol{
     width:30px;min-width:30px;max-width:30px;height:30px;min-height:30px;max-height:30px;flex-basis:30px;
   }
-  .dock-in > .dlab b,.dock-in > .cell b{font-size:10px;}
-  .dock-in > .dlab small,.dock-in > .cell small{font-size:9px;}
+  .dock-in > .dlab b,.dock-in > .cell b{font-size:11px;}
+  .dock-in > .dlab small,.dock-in > .cell small{font-size:9.5px;}
 }
 @media(max-width:760px){
   .dock{padding:0 8px calc(env(safe-area-inset-bottom,0px) + 8px);}
